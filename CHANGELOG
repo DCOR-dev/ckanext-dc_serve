@@ -2,6 +2,12 @@
  - fix: add Bootstrap 5 class "btn-secondary" to the "Manage" button
    (CKAN 2.12 does not style "btn-default" anymore)
  - tests: use Redis 7 in CI (CKAN 2.12 requires Redis >= 6)
+ - setup: use implicit namespace packages (PEP 420) for `ckanext` instead
+   of the deprecated `namespace_packages` (remove `setup.py` and
+   `ckanext/__init__.py`)
+ - setup: specify the license as SPDX expression (license tables in
+   `pyproject.toml` are deprecated)
+ - setup: remove patterns that do not match any files from `MANIFEST.in`
 1.0.11
  - fix: use the actual site user instead of the user "default" in
    background jobs (only worked if `ckan.site_id` was "default")
